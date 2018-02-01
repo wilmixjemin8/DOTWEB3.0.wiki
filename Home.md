@@ -36,9 +36,6 @@ as WORLD Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 and DOTWEB3.0 is (infinitive power infinitive) times greater than JAVA/j2ee.
 
-JDollar(JWEB) P.L name  is  changed  as  DOTWEB3.0 P.L
-
-at  year  2018.
 
 
 When it was Invented? Who invented it?
@@ -96,7 +93,5 @@ This is about more detail about JAVA8
 Note: 
 =====
 
-Only  DOTNET, CH$ ,  GDollar,JAVA8, OAKJAVA7, JWEB-JAVA ,C/C++ Professionals ,SLING,NDOTWEB3.0,JSWORD,JAVAFrameworks Professionals
-
-will  follow this  DOTWEB3.0  Programming Language. 
+Only  DOTNET, CH$ ,  GDollar,JAVA8, OAKJAVA7, JWEB-JAVA ,C/C++ Professionals ,SLING,NDOTWEB3.0,JSWORD,JAVAFrameworks Professionals will  follow this  DOTWEB3.0  Programming Language. 
 
