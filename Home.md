@@ -93,5 +93,5 @@ This is about more detail about JAVA8
 Note: 
 =====
 
-Only  DOTNET, CH$ ,  GDollar,JAVA8, OAKJAVA7, JWEB-JAVA ,C/C++ Professionals ,SLING,NDOTWEB3.0,JSWORD,JAVAFrameworks Professionals will  follow this  DOTWEB3.0  Programming Language. 
+Only  DOTNET, CH$ ,  GDollar,JAVA8, OAKJAVA7, JWEB-JAVA ,C/C++ Professionals ,SLING,NJDollar,JSWORD,JAVAFrameworks Professionals will  follow this  DOTWEB3.0  Programming Language. 
 
